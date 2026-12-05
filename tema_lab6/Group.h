@@ -31,7 +31,7 @@ public:
     static void displayAll();
 
 private:
-    static vector<Group *> allGroups;
+    static vector<Group*> allGroups;
 
     string name;
     string faculty;

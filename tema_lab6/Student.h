@@ -18,7 +18,6 @@ public:
 
     double getAverage() const;
 
-
     void display() const;
 
 
